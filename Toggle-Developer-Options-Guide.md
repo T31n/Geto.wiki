@@ -35,4 +35,5 @@ You can now start launching the selected application by clicking the Android ico
 <img src="https://github.com/JackEblan/Geto/assets/141921460/1b098f7e-2fcb-4959-8b52-1b7ec204720f" alt="5-picsay" width="300">
 
 > **_Warning:_** Don't forget to revert your settings to their original values after using your selected application by clicking the Refresh icon. I've seen a lot of users ignoring this button. We also need to have Setting value on revert, right? Yes, it is applied here.
+
 ![6-picsay](https://github.com/JackEblan/Geto/assets/141921460/18748bdb-d2a6-4b03-b0c3-2395e7de8041)
