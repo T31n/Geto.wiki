@@ -34,5 +34,5 @@ You can now start launching the selected application by clicking the Android ico
 
 ![5-picsay](https://github.com/JackEblan/Geto/assets/141921460/1b098f7e-2fcb-4959-8b52-1b7ec204720f)
 
-> **_Warning:_** Don't forget to revert your settings after using your selected application by clicking the Refresh icon. I've seen alot of users ignoring this button. Remember that we also need to have Setting value on revert? Yes, it is applied here.
+> **_Warning:_** Don't forget to revert your settings back to their original values after using your selected application by clicking the Refresh icon. I've seen alot of users ignoring this button. Do you remember that we also need to have Setting value on revert right? Yes, it is applied here.
 ![6-picsay](https://github.com/JackEblan/Geto/assets/141921460/18748bdb-d2a6-4b03-b0c3-2395e7de8041)
