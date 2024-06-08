@@ -10,7 +10,7 @@ A dialog will appear on screen.
 
 ![4](https://github.com/JackEblan/Geto/assets/141921460/bc6c1a42-4b6a-47b0-811e-5f152da13872)
 
-Fill all the text fields by copying these settings for Developer Options
+Fill all the text fields by copying these settings for Developer Options,
 
 - [ ] System
 - [ ] Secure
