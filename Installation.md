@@ -14,7 +14,8 @@ In the aShell command box, enter the following command,
 pm grant com.android.geto android.permission.WRITE_SECURE_SETTINGS
 ```
 
-Ensure that no errors are reported during the execution of the command.
+> [!TIP]
+> Ensure that no errors are reported during the execution of the command.
 
 ### Start Using Geto
 If the permission is granted successfully, you can now start using Geto without any issues.
