@@ -14,7 +14,7 @@ A dialog will appear on screen.
 <img src="https://github.com/JackEblan/Geto/assets/141921460/bc6c1a42-4b6a-47b0-811e-5f152da13872" alt="5-picsay" width="300">
 
 # Fields
-Select a Settings type and fill all the text fields by copying these settings for Developer Options,
+Select a Setting type and fill all the text fields by copying these settings for Developer Options,
 
 - [ ] System
 - [ ] Secure
@@ -41,6 +41,6 @@ You can now start launching the selected application by clicking the Android ico
 <img src="https://github.com/JackEblan/Geto/assets/141921460/1b098f7e-2fcb-4959-8b52-1b7ec204720f" alt="5-picsay" width="300">
 
 > [!CAUTION]
-> Don't forget to revert your settings to their original values after using your selected application by clicking the Refresh icon. I've seen a lot of users ignoring this button. We also need to have Setting value on revert, right? Yes, it is applied here.
+> Don't forget to revert your settings to their original values after using your selected application by clicking the Refresh icon. I've seen a lot of users ignoring this button. This is where the Setting value on revert is applied.
 
 ![6-picsay](https://github.com/JackEblan/Geto/assets/141921460/18748bdb-d2a6-4b03-b0c3-2395e7de8041)
