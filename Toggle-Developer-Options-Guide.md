@@ -1,16 +1,20 @@
+# Application
 Select an application that has a restriction for enabled Developer Options.
 
 <img src="https://github.com/JackEblan/Geto/assets/141921460/cb33d0bd-d839-4d1b-894e-288f7dc93c97" alt="5-picsay" width="300">
 
+# Settings Icon
 Click the Settings icon.
 
 <img src="https://github.com/JackEblan/Geto/assets/141921460/30d5799d-a7a3-40f9-af59-dc4856775cc6" alt="5-picsay" width="300">
 
+# Dialog
 A dialog will appear on screen.
 
 <img src="https://github.com/JackEblan/Geto/assets/141921460/bc6c1a42-4b6a-47b0-811e-5f152da13872" alt="5-picsay" width="300">
 
-Fill all the text fields by copying these settings for Developer Options,
+# Fields
+Select a Settings type and fill all the text fields by copying these settings for Developer Options,
 
 - [ ] System
 - [ ] Secure
@@ -28,8 +32,10 @@ Setting value on launch
 Setting value on revert
 > 1
 
+# Add
 Click **Add** to save your new settings.
 
+# Start
 You can now start launching the selected application by clicking the Android icon.
 
 <img src="https://github.com/JackEblan/Geto/assets/141921460/1b098f7e-2fcb-4959-8b52-1b7ec204720f" alt="5-picsay" width="300">
