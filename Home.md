@@ -1,4 +1,5 @@
-![20240223_054251_0000](https://github.com/JackEblan/Geto/assets/141921460/bbae9711-49e5-4fae-9d72-0a9851859c9e)
+![certificate of_20241117_105129_0000](https://github.com/user-attachments/assets/f1ddc8bb-dc66-4616-a6fc-4729730395a6)
+
 
 Welcome to the Geto wiki!
 
